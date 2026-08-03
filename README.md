@@ -86,6 +86,3 @@ FileConverter/
 └── README.md            # 本文件
 ```
 
-## 许可证
-
-MIT License
